@@ -1,101 +1,31 @@
-# Financial Intelligence System
+# AI金融情报商店
 
-An automated financial analysis and intelligence system that collects market data, economic indicators, and news sentiment to provide comprehensive financial insights and predictions.
+一个自动化的数字产品商店，提供金融相关的AI生成内容和工具。
 
-## 🚀 Features
+## 🚀 产品介绍
 
-- **Automated Data Collection**: Real-time market data, economic indicators, and financial news
-- **Market Analysis**: Technical analysis, trend identification, and volatility assessment  
-- **Machine Learning Predictions**: Price movement predictions using ensemble methods
-- **Comprehensive Reporting**: Automated report generation with visualizations
-- **Modular Architecture**: Easy to extend and customize
+### 免费工具
+- **每日加密货币分析**：实时监控前10大加密货币，提供交易信号
+- **自动化报告生成**：每日自动生成专业格式的投资报告
 
-## 📋 Requirements
+### 付费产品
+- **加密货币空投作战手册** ($29)：2024年最新空投策略指南
+- **港股美股打新作战手册** ($39)：完整的IPO打新操作手册
 
-- Python 3.8+
-- See `requirements.txt` for dependencies
+## 📊 实时数据
 
-## ⚡ Quick Start
+最新的每日报告可以在 [reports/](reports/) 目录中查看。
 
-```bash
-# Clone the repository
-git clone https://github.com/sakaloan5-create/financial-intelligence.git
-cd financial-intelligence
+## 💡 如何开始
 
-# Create virtual environment (recommended)
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
+1. **免费试用**：运行 `python financial_ops/quick_crypto_analysis.py` 查看实时分析
+2. **购买产品**：访问我们的 [产品页面](https://sakaloan5.github.io/financial-intelligence/)
+3. **订阅服务**：联系作者获取高级AI预测服务
 
-# Install dependencies
-pip install -r requirements.txt
+## 🤝 贡献
 
-# Set up environment variables (optional)
-cp .env.example .env
-# Edit .env with your API keys
+欢迎提交Issue和Pull Request！我们鼓励社区贡献新的分析策略和功能。
 
-# Run the system
-python main.py
-```
+## ⚠️ 免责声明
 
-## 🔧 Configuration
-
-Create a `.env` file with your API keys:
-
-```env
-ALPHA_VANTAGE_API_KEY=your_alpha_vantage_key
-FRED_API_KEY=your_fred_api_key  
-NEWS_API_KEY=your_news_api_key
-```
-
-## 📁 Project Structure
-
-```
-financial-intelligence/
-├── main.py              # Main entry point
-├── config.py            # Configuration management
-├── data_collector.py    # Data collection module
-├── analyzer.py          # Financial analysis module
-├── reporter.py          # Report generation module
-├── requirements.txt     # Python dependencies
-├── .env.example         # Environment template
-├── data/                # Raw data storage
-└── reports/             # Generated reports
-```
-
-## 🤖 Usage
-
-The system runs automatically and generates reports in the `reports/` directory:
-
-```python
-from main import main
-main()
-```
-
-## 📊 Sample Output
-
-Reports include:
-- Market trend analysis
-- Price predictions with confidence intervals
-- Economic indicator analysis
-- News sentiment scores
-- Visual charts and graphs
-
-## 🛠️ Extending the System
-
-The modular design makes it easy to add new features:
-
-1. **New Data Sources**: Extend `DataCollector` class
-2. **New Analysis Methods**: Add methods to `FinancialAnalyzer`
-3. **Custom Reports**: Modify `ReportGenerator` or create new report types
-
-## 📜 License
-
-MIT License - see LICENSE file for details.
-
-## 🙏 Acknowledgments
-
-- Yahoo Finance API (via yfinance)
-- Alpha Vantage API
-- FRED Economic Data API
-- News API
-- scikit-learn for machine learning
+本项目提供的信息仅供参考，不构成投资建议。加密货币投资有高风险，请谨慎决策。

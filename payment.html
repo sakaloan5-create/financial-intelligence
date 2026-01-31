@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI金融情报订阅 - 支付</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+        }
+        .product {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 15px;
+        }
+        .price {
+            font-size: 2em;
+            font-weight: bold;
+            color: #ffd700;
+        }
+        .payment-methods {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 30px 0;
+        }
+        .qr-code {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        .qr-code img {
+            width: 200px;
+            height: 200px;
+        }
+        .instructions {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💰 AI金融情报订阅</h1>
+        <p>选择你想要的产品，扫码支付即可获得</p>
+
+        <div class="product">
+            <h2>🚀 加密货币空投策略包</h2>
+            <p>包含完整的2024年空投作战手册 + 每日更新的空投机会</p>
+            <div class="price">¥29.9/月</div>
+        </div>
+
+        <div class="product">
+            <h2>📈 IPO打新指南</h2>
+            <p>港股美股打新完整策略 + 每日新股分析 + 中签技巧</p>
+            <div class="price">¥19.9/份</div>
+        </div>
+
+        <div class="product">
+            <h2>💎 VIP金融情报套餐</h2>
+            <p>包含以上所有内容 + 专属投资组合建议 + 一对一咨询</p>
+            <div class="price">¥99/月</div>
+        </div>
+
+        <div class="payment-methods">
+            <div class="qr-code">
+                <h3>微信支付</h3>
+                <img src="wechat_qr.png" alt="微信收款码">
+                <p>请备注：产品名称+邮箱</p>
+            </div>
+            <div class="qr-code">
+                <h3>支付宝</h3>
+                <img src="alipay_qr.png" alt="支付宝收款码">
+                <p>请备注：产品名称+邮箱</p>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h3>购买说明：</h3>
+            <p>1. 扫码支付后，请发送支付截图到邮箱：sakaloan5@gmail.com</p>
+            <p>2. 我们会在24小时内通过邮件发送产品文件</p>
+            <p>3. VIP套餐用户将获得专属Telegram群邀请链接</p>
+        </div>
+
+        <a href="index.html" style="color: #ffd700; text-decoration: none; margin-top: 20px; display: inline-block;">
+            ← 返回首页
+        </a>
+    </div>
+</body>
+</html>
